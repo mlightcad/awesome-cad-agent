@@ -69,6 +69,23 @@ Key Features
 - Gym-style simulation interface for agent interaction
 - Web, desktop, and CLI applications
 
+#### hackerscad
+
+https://github.com/trikko/hackerscad
+
+A parametric CAD where the model is code, built on OpenCascade, with a desktop app that people and AI agents use together: the agent edits the model in the same window the user works in.
+
+Key Features
+
+- Native B-Rep geometry (OpenCascade): fillets, chamfers, shells, lofts, threads, patterns, constrained sketches
+- Models are plain `.hcad` scripts, a small sandboxed language with C-style syntax that agents write reliably
+- Local stdio MCP server (`hcad mcp`) with about 50 tools: check, render to pictures, measure, section, export, and drive the user's open window
+- Agents see their work: renders, dimensions and printability checks after every change
+- Remodelling tools that compare a copy with an STL or STEP original and report where they differ
+- Agent skill and AGENTS.md generated from the reference (`hcad docs --skill`)
+- STEP, STL, 3MF export; STL, OBJ, 3MF, glTF, STEP, SVG, DXF import; 2D drawings to SVG, PDF, DXF
+- No other CAD application needed; Linux, Windows and macOS
+  
 ### 2D / 3D CAD
 
 #### CADCraft
@@ -166,6 +183,12 @@ Key Features
 - Local stdio MCP server (`mesh2cad mcp`) with convert, params, and edit tools
 - Does not require a locally installed CAD application for CadQuery or OpenSCAD export
 - MIT license, published on PyPI as `mesh2cad`
+
+#### hackerscad
+
+https://github.com/trikko/hackerscad
+
+The MCP server of the hackerscad parametric CAD (see [AI-Native CAD Applications](#-ai-native-cad-applications)): agents write and check B-Rep models, render and measure them, and work in the user's open window.
 
 ### AutoCAD and DWG/DXF
 
