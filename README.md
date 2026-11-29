@@ -188,7 +188,7 @@ Key Features
 
 https://github.com/trikko/hackerscad
 
-The MCP server of the hackerscad parametric CAD (see [AI-Native CAD Applications](#-ai-native-cad-applications)): agents write and check B-Rep models, render and measure them, and work in the user's open window.
+The MCP server of the hackerscad parametric CAD (see [AI-Native CAD Applications](#-ai-native-cad-applications)): agents write and check B-Rep models, render, measure and export them, headless or in the user's open window.
 
 ### AutoCAD and DWG/DXF
 
