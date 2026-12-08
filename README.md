@@ -538,6 +538,18 @@ Key Features
 
 Note: Inkworks produces code-driven 3D mechanism animations and engineering-drawing-style pages rather than native CAD geometry; it provides no CAD kernel and no STEP/DXF import or export.
 
+#### Mint Three.js Skills
+
+https://github.com/mintdotgg/mint-threejs-skills [![GitHub stars](https://img.shields.io/github/stars/mintdotgg/mint-threejs-skills?style=flat-square&logo=github&color=blue)](https://github.com/mintdotgg/mint-threejs-skills)
+
+MIT-licensed Agent Skills for building, inspecting, and debugging browser-based Three.js 3D visualizations, GLB model viewers, and interactive 3D asset pipelines using Mint MCP (`https://mcp.mint.gg/mcp`).
+
+Key Features
+
+- Agent Skills for Claude Code, Codex, Cursor, and Gemini CLI
+- Browser-based Three.js scene authoring, lighting, camera, and GLB inspection workflows
+- Integrates with Mint's remote Streamable HTTP MCP server for 3D asset generation and revision
+
 ---
 
 ## 🧰 CAD Harness Plugins
