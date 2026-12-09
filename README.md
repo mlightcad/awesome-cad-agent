@@ -184,6 +184,21 @@ Key Features
 - Mechanical drafting and engineering drawing workflows
 - P&ID and floor-plan automation
 
+#### MST CAD MCP
+
+https://github.com/mst-sg/mst-cad-mcp
+
+An MIT-licensed MCP server for mechanical CAD and drawing workflows combining 100% offline DXF/STEP metadata inspection with deterministic 2D DXF/DWG-to-3D B-Rep STEP preview, library-driven STEP assembly, and 2D drawing revision diff via MST AI Engineer Cloud (`app.mst-us.ai`).
+
+Key Features
+
+- Offline local `.dxf` inspection (AutoCAD version, `$INSUNITS`, extents, layers, blocks, entity counts, 2D-to-3D readiness checks) with zero file upload
+- Offline local `.step`/`.stp` inspection (ISO-10303-21 schema AP203/AP214/AP242, originating CAD system, B-Rep solids, cylindrical surfaces, assembly occurrences)
+- Deterministic OpenCASCADE 2D DXF/DWG-to-3D B-Rep STEP preview and HLR re-projection scoring on built-in public samples or non-confidential drawings
+- Library-driven 3D STEP assembly and Revit/IFC equipment clearance envelope generation
+- Pixel-accurate 2D drawing revision diff (PDF/PNG/JPG/DXF/DWG)
+- Works out of the box via `npx -y github:mst-sg/mst-cad-mcp` for Claude Desktop, Cursor, Claude Code, and VS Code
+
 ### FreeCAD
 
 #### FreeCAD MCP
