@@ -116,6 +116,23 @@ Key Features
 - Programmatic integration through npm packages or one-line iframe embed
 - Desktop and mobile browser support with touch gestures
 
+### EDA / PCB
+
+#### AIR-eda
+
+https://github.com/bolitecenv/air-eda-source [![GitHub stars](https://img.shields.io/github/stars/bolitecenv/air-eda-source?style=flat-square&logo=github&color=blue)](https://github.com/bolitecenv/air-eda-source)
+
+A local-first schematic and multi-layer PCB editor built in Rust + WebAssembly with a bundled MCP server (`air-eda-local`) and pure-Rust 3D STEP export for ECAD/MCAD co-design.
+
+Key Features
+
+- Pure-Rust core (9 crates + WASM) with no external SPICE, EM, or CAD kernel dependencies
+- Bundled stdio MCP server exposing 100+ tools and workflow skills for schematic capture, placement, A* autorouting, and DRC/DFM
+- Built-in SPICE simulator (DC, AC, transient) and local DC IR-drop, steady-state thermal, and 3D FDTD electromagnetic solvers
+- Real-time DRC, approximate JLCPCB DFM checks, and Gerber / Drill / BOM / CPL export
+- Pure-Rust parametric 3D STEP and `.mech.json` mechanical constraint export for collaborative board + enclosure design with 3D CAD tools such as SolidCraft
+- Offline desktop apps (macOS, Windows, Linux) with SQLite history, Git-friendly folder sync, and on-demand official KiCad 3D models
+
 ---
 
 ## 🔌 CAD MCP Servers
