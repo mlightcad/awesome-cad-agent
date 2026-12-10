@@ -167,6 +167,22 @@ Key Features
 - Does not require a locally installed CAD application for CadQuery or OpenSCAD export
 - MIT license, published on PyPI as `mesh2cad`
 
+#### ArchLang
+
+https://github.com/ChanMeng666/archlang [![GitHub stars](https://img.shields.io/github/stars/ChanMeng666/archlang?style=flat-square&logo=github&color=blue)](https://github.com/ChanMeng666/archlang)
+
+An open-source (MIT) DSL for floor plans as code: a plain-text `.arch` file compiles to dimensioned SVG, DXF, and PDF drawings, with a linter, an MCP server, a CLI, and agent skills so an AI agent can write a plan, check it, and fix it.
+
+Key Features
+
+- Plain-text `.arch` source compiled to dimensioned SVG, DXF, and PDF floor plans
+- Linter and geometric validation that report what is wrong so the agent can fix the source
+- MCP server, hosted (`https://mcp.archlang.uk/mcp`) or local stdio (`npx -y @chanmeng666/archlang-mcp`)
+- CLI (`npx -y @chanmeng666/archlang`) for compile, describe, and validate with JSON output
+- Agent skills for brief-to-plan, editing, review, and export
+- DXF export opens in AutoCAD and other CAD tools; no locally installed CAD application required
+- MIT license, written in TypeScript, published on npm as `@chanmeng666/archlang`
+
 ### AutoCAD and DWG/DXF
 
 #### AutoCAD-MCP
