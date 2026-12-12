@@ -404,6 +404,21 @@ Key Features
 - Browser-based UI with 3D preview and downloadable results
 - Built on build123d, LangGraph, and Aider
 
+#### PartBuddy
+
+https://github.com/PartBuddy/partbuddy [![GitHub stars](https://img.shields.io/github/stars/PartBuddy/partbuddy?style=flat-square&logo=github&color=blue)](https://github.com/PartBuddy/partbuddy)
+
+An open-source desktop app (GPL-3.0) in which an AI assistant designs functional 3D-printed parts in SolidCraft: it asks for the measurements first, builds parametric CAD step by step and checks the part against the user's printer after every change.
+
+Key Features
+
+- Asks clarifying questions before building
+- Parametric CAD through SolidCraft's MCP server
+- Print check against printer and material after every change
+- Works with Claude Code, ChatGPT or local models (Ollama, LM Studio)
+- Imports circuit boards, STEP and STL and builds cases around them
+- 3MF hand-off to Bambu Studio and OrcaSlicer
+
 ---
 
 ## 🧩 CAD Agent Skills
