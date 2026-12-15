@@ -38,6 +38,19 @@ CAD applications designed with AI agents and programmatic interaction as first-c
 
 ### Parametric CAD
 
+#### openSolid
+
+https://github.com/winterlzd/openSolid [![GitHub stars](https://img.shields.io/github/stars/winterlzd/openSolid?style=flat-square&logo=github&color=blue)](https://github.com/winterlzd/openSolid)
+
+A desktop parametric CAD prototype that lets an agent and a designer edit the same feature tree through a built-in MCP server.
+
+Key Features
+
+- Sketch-based part modeling with editable extrusions, cuts, and fillets
+- Local MCP over Streamable HTTP or stdio without a separate CAD host
+- Python SDK for inspecting geometry and generating part variants
+- Engineering drawings and STEP / IGES exchange with OCCT
+
 #### SolidCraft
 
 https://github.com/tangency-labs/solidcraft [![GitHub stars](https://img.shields.io/github/stars/tangency-labs/solidcraft?style=flat-square&logo=github&color=blue)](https://github.com/tangency-labs/solidcraft)
