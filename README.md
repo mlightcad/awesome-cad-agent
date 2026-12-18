@@ -320,6 +320,21 @@ Key Features
 - Electrical connectivity analysis
 - MCP-compatible AI assistant integration
 
+#### Kelvin
+
+https://github.com/hridaya423/kelvin [![GitHub stars](https://img.shields.io/github/stars/hridaya423/kelvin?style=flat-square&logo=github&color=blue)](https://github.com/hridaya423/kelvin)
+
+An open-source PCB design suite in Rust that opens and saves KiCad 10 projects and ships a local MCP server for AI agents.
+
+Key Features
+
+- `kelvin mcp` for project files and `kelvin mcp --attach` for the design open in the app
+- Default tools: open, search, do and render
+- Edits, design rule checks and board renders through MCP
+- Claude Code, Codex and Cursor setup with `kelvin ax setup`
+- Review mode in the app, where each proposed change is accepted or rejected
+- Standalone: no KiCad installation required
+
 ### OpenSCAD
 
 #### OpenSCAD MCP
