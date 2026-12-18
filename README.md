@@ -704,6 +704,21 @@ Key Features
 - Deterministic execution-based scoring via voxel IoU, with no LLM judge
 - One-command runner with pinned environment and Hugging Face dataset
 
+#### MST-BRepA Benchmark
+
+https://github.com/mst-sg/mst-brepa-benchmark [![GitHub stars](https://img.shields.io/github/stars/mst-sg/mst-brepa-benchmark?style=flat-square&logo=github&color=blue)](https://github.com/mst-sg/mst-brepa-benchmark)
+
+An MIT-licensed reproducible benchmark harness, offline STEP folder duplicate pre-audit CLI, and SOLIDWORKS 2024 SP5 rebuild verification macro suite for evaluating native B-Rep CAD AI models on dumb STEP solids and industrial PDM libraries.
+
+Key Features
+
+- Native analytical B-Rep evaluation (not mesh/voxel approximation) across NIST FTC-10, CTC-02, and SEMI F78 IGS STEP solids
+- Verifiable SOLIDWORKS 2024 SP5 `.bas` rebuild macros (100% clean rebuild / 87.2% feature pass)
+- 100% offline pure-Python STEP folder geometric duplicate pre-audit CLI (zero network calls)
+- Live CPU-inference verification scripts covering MFCAD++ few-shot segmentation, CNC DFM, 3D port tagging, and 0.07 ms PDM 3D deduplication
+- Does not require a locally installed CAD application to run the offline auditor or API benchmarks
+- Companion Hugging Face model card (`mst-sg/MST-BRepA-v5-MechAware`) and MIT CAD MCP server (`mst-sg/mst-cad-mcp`)
+
 ---
 
 ## 🔬 CAD AI Research
