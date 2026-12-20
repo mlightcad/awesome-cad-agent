@@ -163,6 +163,19 @@ Key Features
 - Convert STL meshes to STEP and parametric CadQuery, OpenSCAD, or FreeCAD scripts
 - Named dimensions such as hole diameter, fillet radius, and boss height
 - Self-check gate that reports deviation and volume error and refuses a bad fit
+
+#### aicad-mcp
+
+https://github.com/ACs-del/aicad-mcp [![GitHub stars](https://img.shields.io/github/stars/ACs-del/aicad-mcp?style=flat-square&logo=github&color=blue)](https://github.com/ACs-del/aicad-mcp)
+
+An open-source (MIT) parametric CAD MCP server, CLI, and TypeScript library (`npx -y aicad-mcp`) powered by `manifold-3d` and `replicad` / OpenCascade in Node/WASM.
+
+Key Features
+
+- 10 MCP tools for Gridfinity bins/baseplates, involute spur gears, parametric brackets/spacers/boxes, library mounts, and fastener clearance lookups
+- Exports watertight binary `.stl`, exact B-rep `.step` (ISO-10303-21), `.svg`, and AutoCAD R12 `.dxf`
+- Local stdio MCP server with zero external CAD desktop dependency or API key required
+- Optional zero-install stateless HTTP MCP endpoint at `https://aicadhub.com/api/mcp`
 - Local stdio MCP server (`mesh2cad mcp`) with convert, params, and edit tools
 - Does not require a locally installed CAD application for CadQuery or OpenSCAD export
 - MIT license, published on PyPI as `mesh2cad`
