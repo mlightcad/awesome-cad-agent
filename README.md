@@ -704,6 +704,19 @@ Key Features
 - Deterministic execution-based scoring via voxel IoU, with no LLM judge
 - One-command runner with pinned environment and Hugging Face dataset
 
+#### ZeroPart AI CAD Benchmark
+
+https://github.com/zeropartcad/ai-cad-benchmark [![GitHub stars](https://img.shields.io/github/stars/zeropartcad/ai-cad-benchmark?style=flat-square&logo=github&color=blue)](https://github.com/zeropartcad/ai-cad-benchmark)
+
+An open-source (MIT) manufacturing-oriented AI CAD verification benchmark and zero-dependency Python geometry verifier distinguishing exact parametric B-Rep outputs from non-parametric triangle meshes.
+
+Key Features
+
+- 10 graded L1–L7 mechanical and mechatronics CAD benchmark tasks (brackets, drone motors, carbon frames, thermal chambers, FSAE uprights, and 4-layer MCAD+ECAD assemblies)
+- Zero-dependency MIT Python CLI (`verify_cad_outputs.py`) for deterministic DXF closed-loop/hole/net-area (`< 0.01 mm²` vs `volume / thickness`) and Binary/ASCII STL divergence-theorem volume & half-edge watertightness checks
+- Tool-agnostic STEP, DXF, and STL manufacturing rubric — no LLM-as-a-judge scoring and no local proprietary CAD installation required to run the verifier
+- Includes reproducible sample artifacts, unit tests, and verified reference results across 6 local assemblies
+
 ---
 
 ## 🔬 CAD AI Research
