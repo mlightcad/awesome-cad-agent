@@ -167,6 +167,20 @@ Key Features
 - Does not require a locally installed CAD application for CadQuery or OpenSCAD export
 - MIT license, published on PyPI as `mesh2cad`
 
+#### PartSpec
+
+https://github.com/rrrrrremy/partspec-mcp [![GitHub stars](https://img.shields.io/github/stars/rrrrrremy/partspec-mcp?style=flat-square&logo=github&color=blue)](https://github.com/rrrrrremy/partspec-mcp)
+
+A free CAD parts registry and parametric OpenCASCADE engine over Streamable HTTP MCP (`https://mcp.partspec.dev/mcp`), stdio (`npx partspec-mcp`, `uvx partspec-mcp`), and REST API. No login or API key is required.
+
+Key Features
+
+- 13,635 STEP B-Rep CAD models with canonical coordinate frames, mounting datums, hole tables, keep-out zones, and SPDX license metadata
+- 80 parametric generators for on-demand fasteners, bearings, extrusions, pulleys, standoffs, and enclosures
+- 9 MCP tools (`search_parts`, `get_part`, `download_part`, `bom`, `place_part`, `list_parametric_generators`, `generate_standard_part`, `request_missing_part`, `supplier_demand_report`)
+- Runnable placement code generation for build123d, CadQuery, FreeCAD, and SolidCraft without a local CAD install
+- Bundled agent skill (`npx skills add rrrrrremy/partspec-mcp`) and MIT-licensed bridge repo
+
 ### AutoCAD and DWG/DXF
 
 #### AutoCAD-MCP
