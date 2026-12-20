@@ -498,6 +498,19 @@ Key Features
 - Dimension-driven, hybrid, visual-trace, and geometry-only redraw profiles separating visual similarity from dimensional accuracy
 - Automates AutoCAD through Windows COM; requires a local AutoCAD installation on Windows with pywin32
 
+#### ZeroPart CAD Agent Skills
+
+https://github.com/zeropartcad/cad-agent-skills [![GitHub stars](https://img.shields.io/github/stars/zeropartcad/cad-agent-skills?style=flat-square&logo=github&color=blue)](https://github.com/zeropartcad/cad-agent-skills)
+
+An open-source (MIT) collection of 6 mechanical engineering agent skills, DFM checklists, and local MCP workflows for Claude Code, Codex CLI, Gemini CLI, OpenCode, and Cursor.
+
+Key Features
+
+- Six standalone `SKILL.md` modules covering CNC pocket DFM, flat-plate carbon/aluminum DXF verification (`< 0.01 mm²` area cross-check), ISO 261/273/4762 fasteners & bearing fits, sheet-metal K-factor bending, 3D printing tolerances, and fail-closed B-Rep MCP workflows
+- Installable via `npx skills add zeropartcad/cad-agent-skills`, `AGENTS.md`, or `.cursor/rules/cad-engineering.mdc`
+- Works standalone with any CAD toolchain (no proprietary CAD installation required for the DFM/ISO checklists) and pairs natively with local MCP CAD servers
+- Includes automated frontmatter & schema validation (`scripts/validate_skills.py`)
+
 ---
 
 ## 🎨 Technical Illustration & Visualization
