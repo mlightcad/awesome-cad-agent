@@ -167,6 +167,18 @@ Key Features
 - Does not require a locally installed CAD application for CadQuery or OpenSCAD export
 - MIT license, published on PyPI as `mesh2cad`
 
+#### OXXRING Elastomer Compatibility & Compression-Set MCP
+
+https://github.com/oxxring/elastomer-compatibility-and-cset-mcp [![GitHub stars](https://img.shields.io/github/stars/oxxring/elastomer-compatibility-and-cset-mcp?style=flat-square)](https://github.com/oxxring/elastomer-compatibility-and-cset-mcp)
+
+Zero-dependency MIT Python MCP server (`uvx oxxring-elastomer-mcp`, listed on the Official MCP Registry) giving CAD and mechanical design agents deterministic access to 584 elastomer compounds, 7,736 chemical compatibility pairings, and coupled thermal groove-lock screening.
+
+Key Features
+
+-   4 read-only JSON-RPC 2.0 tools (Glama 4/4 Grade-A TDQS 4.1/5) for elastomer screening and ASTM D395 compression-set benchmarks
+-   Flags 33 documented EPDM-vs-FKM polarity inversions and 12 FFKM chemical exclusions with zero third-party trademarks
+-   Zero runtime dependencies (`pip install oxxring-elastomer-mcp`) with CERN Zenodo and Kaggle permanent DOIs
+
 ### AutoCAD and DWG/DXF
 
 #### AutoCAD-MCP
