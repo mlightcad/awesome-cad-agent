@@ -498,6 +498,18 @@ Key Features
 - Dimension-driven, hybrid, visual-trace, and geometry-only redraw profiles separating visual similarity from dimensional accuracy
 - Automates AutoCAD through Windows COM; requires a local AutoCAD installation on Windows with pywin32
 
+#### Taper
+
+https://github.com/kaitoi-labs/taper [![GitHub stars](https://img.shields.io/github/stars/kaitoi-labs/taper?style=flat-square&logo=github&color=blue)](https://github.com/kaitoi-labs/taper)
+
+The [model-solids skill](https://github.com/kaitoi-labs/taper/tree/main/.agents/skills/model-solids) guides a coding agent through writing and revising parametric solid models from descriptions or reference photos.
+
+Key Features
+
+- Editable scripts with named parts and dimensions
+- Local Rust or WebAssembly execution without a desktop CAD application
+- STEP, GLB and STL export, plus OBJ through the native CLI
+
 ---
 
 ## 🎨 Technical Illustration & Visualization
