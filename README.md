@@ -69,6 +69,21 @@ Key Features
 - Gym-style simulation interface for agent interaction
 - Web, desktop, and CLI applications
 
+#### outprinted
+
+https://github.com/outprinted/outprinted [![GitHub stars](https://img.shields.io/github/stars/outprinted/outprinted?style=flat-square&logo=github&color=blue)](https://github.com/outprinted/outprinted)
+
+An open-source (AGPL-3.0), local-first desktop CAD workbench and MCP server where coding agents write editable `build123d` Python projects, check printability, and slice locally with OrcaSlicer.
+
+Key Features
+
+- Parametric B-Rep solid modeling via OpenCascade (`build123d`) with live dimension sliders
+- Local desktop app (macOS, Windows, Linux) and MCP server (`npx outprinted install`) for Claude Code, Codex, opencode, Cursor, and Antigravity
+- Automated geometry and printability checks (watertightness, wall thickness, overhangs, tip-over, and moving-assembly collisions)
+- Built-in OrcaSlicer slicing with layer preview, filament waste estimates, and direct printing to supported Bambu Lab printers
+- STEP, 3MF, STL, GLB, and dimensioned SVG drawing export; imports STEP, IGES, BREP, STL, 3MF, and KiCad boards
+- Multi-piece assemblies with real hardware clearances, phone caliper measurement sheets, and cropped fit-test prints
+
 ### 2D / 3D CAD
 
 #### CADCraft
