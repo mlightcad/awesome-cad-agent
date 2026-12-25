@@ -118,6 +118,19 @@ Key Features
 
 ---
 
+#### Sculta Cloud MCP
+
+<https://sculta.org/guides/sculta-mcp-setup/>  
+Remote MCP Endpoint: <https://sculta.org/mcp>
+
+Hosted Streamable HTTP MCP server and browser pure-Rust WebAssembly 3D CAD workbench built on the open-source `sculta-3d` 0.5.0 engine.
+
+**Key Features**
+
+-   Streamable HTTP MCP endpoint (`https://sculta.org/mcp`) compatible with Claude Code, Cursor, and Codex
+-   Generates watertight 3D-printable CAD parts (STL, STEP, 3MF, GLB) with interactive browser preview links (`generate_cad_model`)
+-   Supports high-detail PBR 3D sculpt generation (`create_high_detail_sculpt`, `get_sculpt_result`) and free local parametric code editing in the browser
+
 ## 🔌 CAD MCP Servers
 
 MCP (Model Context Protocol) servers expose CAD application functionality and data to AI agents through standardized tools and resources.
