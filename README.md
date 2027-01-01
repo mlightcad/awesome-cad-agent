@@ -83,6 +83,20 @@ Key Features
 - Deterministic 0-token AST write-back for Web projects; BYOK multi-agent review with git worktree isolation
 - MIT licensed, with upstream attribution in `NOTICE.md` and a CycloneDX SBOM
 
+#### Sculta Workbench
+
+https://github.com/celandineakina-cpu/sculta-workbench [![GitHub stars](https://img.shields.io/github/stars/celandineakina-cpu/sculta-workbench?style=flat-square&logo=github&color=blue)](https://github.com/celandineakina-cpu/sculta-workbench)
+
+A native Windows desktop workbench built on Sculta's MIT B-Rep kernel (commit `36d0cfe`), combining visual scene editing with AST-safe agent writes and deterministic preflight before committing changes.
+
+Key Features
+
+- In-process Sculta `sculta-core` / `sculta-lang` compiled to `mcs-geometry.wasm` (no Blender, external CLI or MCP server required)
+- One-line parametric recipes producing checked B-Rep meshes with edge, face and volume validation
+- 60 Hz × 180 frame Rapier physics preflight and diff review before applying scene edits
+- Deterministic 0-token AST write-back for Web projects; BYOK multi-agent review with git worktree isolation
+- MIT licensed, with upstream attribution in `NOTICE.md` and a CycloneDX SBOM
+
 ### 2D / 3D CAD
 
 #### CADCraft
