@@ -17,6 +17,7 @@ Inspired by the [awesome-list](https://github.com/sindresorhus/awesome) philosop
   - [AutoCAD and DWG/DXF](#autocad-and-dwgdxf)
   - [FreeCAD](#freecad)
   - [SolidWorks](#solidworks)
+  - [Revit](#revit)
   - [Rhino](#rhino)
   - [Onshape](#onshape)
   - [KiCad](#kicad)
@@ -269,6 +270,22 @@ Key Features
 - Part and sketch creation
 - Feature modeling and modification
 - AI-driven CAD automation
+
+### Revit
+
+#### Model MCP
+
+https://github.com/sharafutdinovdi/revit-model-mcp [![GitHub stars](https://img.shields.io/github/stars/sharafutdinovdi/revit-model-mcp?style=flat-square&logo=github&color=blue)](https://github.com/sharafutdinovdi/revit-model-mcp)
+
+An open source MCP server and Windows add-in for reading, checking and editing live models in a locally installed Autodesk Revit 2022 to 2027.
+
+Key Features
+
+- Works on native Revit elements through the Revit API
+- One named Undo entry per transactional edit
+- Workstation read-only lock
+- Model checks and Excel reports
+- PDF, DWG, IFC, NWC and CSV export
 
 ### Rhino
 
