@@ -670,6 +670,22 @@ Key Features
 
 Note: Sculta is a polygon-mesh modeling engine rather than a parametric B-Rep CAD kernel; its STEP export lifts analytic surfaces from mesh topology and falls back to faceted solids on untagged or deformed meshes.
 
+#### Cadaver
+
+https://github.com/Archee-Studio/cadaver [![GitHub stars](https://img.shields.io/github/stars/Archee-Studio/cadaver?style=flat-square&logo=github&color=blue)](https://github.com/Archee-Studio/cadaver)
+
+A headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files, written in Blood. It does not need AutoCAD or any other CAD application installed.
+
+Key Features
+
+- Reads DWG from R10 to R2018 and DXF from R12 to R2018
+- Edits entities and converts between DWG and DXF versions
+- Renders drawings to PNG, SVG and PDF
+- JSON reports that count what a conversion could not keep
+- Blood, Rust and Python SDKs
+
+Note: Cadaver is a research preview for macOS and Linux. Work on copies and check the output in a second reader.
+
 ---
 
 ## 📏 CAD Benchmarks & Evaluation
