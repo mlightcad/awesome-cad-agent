@@ -167,6 +167,19 @@ Key Features
 - Does not require a locally installed CAD application for CadQuery or OpenSCAD export
 - MIT license, published on PyPI as `mesh2cad`
 
+#### NEUROBOY MCP
+
+https://github.com/neuroboy-ai/neuroboy-mcp [![GitHub stars](https://img.shields.io/github/stars/neuroboy-ai/neuroboy-mcp?style=flat-square&logo=github&color=blue)](https://github.com/neuroboy-ai/neuroboy-mcp)
+
+A zero-auth, read-only Streamable HTTP MCP server (`https://neuroboy.ai/mcp`) providing parametric OpenCASCADE 3D CAD generation, 4-angle visual inspection, and client-side Rust/WASM STL/3MF DFM analysis alongside Claude Code and Cursor plugins.
+
+Key Features
+
+- Zero-install Streamable HTTP MCP endpoint (`https://neuroboy.ai/mcp`)
+- Parametric 3D CAD generation with OpenCASCADE/CadQuery and STEP/STL export
+- Client-side Rust/WASM STL/3MF DFM checker and fastener tolerance calculator
+- Drop-in setup for Claude Code, Cursor, and MCP-compatible agents
+
 ### AutoCAD and DWG/DXF
 
 #### AutoCAD-MCP
