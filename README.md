@@ -167,6 +167,20 @@ Key Features
 - Does not require a locally installed CAD application for CadQuery or OpenSCAD export
 - MIT license, published on PyPI as `mesh2cad`
 
+#### Arc
+
+https://github.com/Archee-Studio/arc [![GitHub stars](https://img.shields.io/github/stars/Archee-Studio/arc?style=flat-square&logo=github&color=blue)](https://github.com/Archee-Studio/arc)
+
+A text language for mechanical parts with a built-in MCP server, so an agent can write a part, check it and get the drawing back as a picture.
+
+Key Features
+
+- Local stdio MCP server (`arc mcp`) with check, build, test, show and guide tools
+- Shapes, fits, materials and the rules a part must meet in one text file
+- Writes PDF, DXF and DWG drawings, STEP, STL and a parts list
+- Does not require a locally installed CAD application
+- Apache-2.0 license, early stage
+
 ### AutoCAD and DWG/DXF
 
 #### AutoCAD-MCP
